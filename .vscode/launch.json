@@ -1,0 +1,25 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "(gdb) Launch Fortran",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${fileDirname}/${fileBasenameNoExtension}.exe",
+            "cwd": "${workspaceFolder}",
+            "MIMode": "gdb",
+            "miDebuggerPath": "D:/workspace-programming/msys2-env/msys64/msys64/mingw64/bin/gdb.exe",
+            "externalConsole": true,
+            "logging": {
+                "engineLogging": true
+            },
+            "miDebuggerArgs": "--command=${workspaceFolder}/.gdbinit",
+            "stopAtEntry": true,
+            "setupCommands": [
+                {
+                    "text": "-enable-pretty-printing"
+                }
+            ]
+        }
+    ]
+}
